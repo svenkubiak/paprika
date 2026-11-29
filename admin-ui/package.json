@@ -12,7 +12,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.160",
+    "@iconify-json/lucide": "^1.2.161",
     "@nuxt/ui": "^4.13.1",
     "@vueuse/core": "^14.4.0",
     "qrcode": "^1.5.4",
