@@ -12,12 +12,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.165",
-    "@nuxt/ui": "^4.13.1",
+    "@iconify-json/lucide": "^1.2.166",
+    "@nuxt/ui": "^4.13.2",
     "@vueuse/core": "^14.4.0",
     "qrcode": "^1.5.4",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@types/qrcode": "^1.5.6",
