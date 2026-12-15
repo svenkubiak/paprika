@@ -9,7 +9,7 @@
 	<packaging>jar</packaging>
 	<url>https://github.com/svenkubiak/paprika</url>
 	<properties>
-		<mangooio.version>11.2.0</mangooio.version>
+		<mangooio.version>11.2.1</mangooio.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<jdk.version>25</jdk.version>
 		<node.version>v24.23.0</node.version>
@@ -434,7 +434,7 @@
 					<dependency>
 						<groupId>org.codehaus.mojo</groupId>
 						<artifactId>extra-enforcer-rules</artifactId>
-						<version>1.13.0</version>
+						<version>1.14.0</version>
 					</dependency>
 				</dependencies>
 			</plugin>
