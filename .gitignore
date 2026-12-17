@@ -23,3 +23,4 @@
 *.pem
 CLAUDE.md
 admin-ui/.gitignore
+.cursor/rules

@@ -353,7 +353,7 @@ const jsonMaxBytesHint = computed(() => {
             </PField>
             <PSwitchField
               v-model="row.relationCascadeDelete"
-              label="Cascade delete related records"
+              label="Delete the records this field points to"
               icon="i-lucide-trash-2"
               :help="schemaFieldHints.relationCascadeDelete.short"
               :details="schemaFieldHints.relationCascadeDelete.long"

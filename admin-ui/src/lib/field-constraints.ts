@@ -58,7 +58,7 @@ export function fieldConstraintHint(field: FieldDefinition): string | undefined 
       const maxSelect = opts.maxSelect || 1
       if (opts.collection) parts.push(`Record id in ${opts.collection}`)
       if (maxSelect > 1) parts.push(`up to ${maxSelect} of them, comma separated`)
-      if (opts.cascadeDelete) parts.push('deleted along with this record')
+      if (opts.cascadeDelete) parts.push('deleting this record also deletes the records it points to')
       break
     }
     case 'FILE': {

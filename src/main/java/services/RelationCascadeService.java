@@ -22,7 +22,12 @@ import java.util.Objects;
 import static com.mongodb.client.model.Filters.eq;
 
 /**
- * Targets are client-chosen and not covered by the request's AuthorizationDecision, so each is
+ * Deleting the record that holds the relation deletes the records whose ids are stored in a
+ * cascade field. Deleting a target does not delete the holder and is not refused; the holder keeps
+ * a dangling id. This is the opposite of SQL {@code ON DELETE CASCADE} and of PocketBase
+ * {@code cascadeDelete}.
+ *
+ * <p>Targets are client-chosen and not covered by the request's AuthorizationDecision, so each is
  * authorized against its own collection's delete rule; forbidden targets are skipped. One level
  * deep by design, since relations may form cycles.
  */

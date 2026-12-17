@@ -27,6 +27,10 @@ Any field can be marked **required** (must be present and non-empty on create) a
 
 A `RELATION` field stores the id (or ids, if `maxSelect > 1`) of records in another collection. Relations to the built-in `users` collection are how ownership works — see [Roles & Permissions](/concepts/roles-and-permissions#the-rule-engine-how-tenant-user-data-access-actually-works). Enabling **cascade delete** on a relation means deleting the record that *holds* the relation also deletes the record(s) it points at — and only those the caller could have deleted directly: the `deleteRule` of the target collection is evaluated for every one of them, with the identity of whoever triggered the delete. A target the caller may not delete stays untouched, and a target collection without a delete rule is never emptied this way.
 
+::: warning Not a foreign-key cascade
+This is the opposite of SQL `ON DELETE CASCADE` and of PocketBase's `cascadeDelete`. Those delete the row that holds the foreign key when the target row is deleted. Paprika deletes the target when the holding row is deleted. Turning the switch on to clean up children when the parent goes deletes the parent when a child goes.
+:::
+
 Ownership is not the only shape access control takes: when data belongs to a **group** of users
 rather than to one person, the record points at a group and a second collection records who is in
 it. That is what the `group` and `peers` rules do — see [Roles & Permissions → Group membership](/concepts/roles-and-permissions#group-membership-group-and-peers).

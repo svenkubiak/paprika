@@ -48,9 +48,10 @@ export const schemaFieldHints = {
     short: 'Maximum number of related record IDs. Use 1 for a single relation.'
   },
   relationCascadeDelete: {
-    short: 'When this record is deleted, linked records in the related collection are deleted too.',
+    short:
+      'Deleting this record also deletes the records this field points to. Deleting one of those records leaves this record in place.',
     long:
-      'Only those the caller may delete: the delete rule of the related collection is checked for each of them.'
+      'Only records the caller may delete are removed: the delete rule of the related collection is checked for each of them. Deleting a linked record is not refused and does not delete this record; the field then points at an id that no longer exists.'
   },
   minLength: {
     short: 'Minimum number of characters required in the text value.'
