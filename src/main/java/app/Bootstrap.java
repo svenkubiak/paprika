@@ -148,7 +148,7 @@ public class Bootstrap implements MangooBootstrap {
                 On.post().to("/api/meta/tenants").respondeWith("create"),
                 On.get().to("/api/meta/tenants/{tenantId}").respondeWith("read"),
                 On.patch().to("/api/meta/tenants/{tenantId}").respondeWith("update"),
-                On.delete().to("/api/meta/tenants/{tenantId}").respondeWith("delete"),
+                On.delete().to("/api/meta/tenants/{tenantId}").respondeWith("delete").withBlocking(),
                 On.post().to("/api/meta/tenants/{tenantId}/users").respondeWith("createUser"),
                 On.get().to("/api/meta/tenants/{tenantId}/users").respondeWith("listUsers"),
                 On.patch().to("/api/meta/tenants/{tenantId}/users/{userId}").respondeWith("updateUser"),
