@@ -12,19 +12,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.167",
+    "@iconify-json/lucide": "^1.2.169",
     "@nuxt/ui": "^4.13.3",
     "@vueuse/core": "^14.4.0",
     "qrcode": "^1.5.4",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.5"
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
     "@types/qrcode": "^1.5.6",
     "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "^6.0.3",
-    "vite": "^8.4.4",
-    "vue-tsc": "^3.4.3"
+    "vite": "^8.4.5",
+    "vue-tsc": "^3.4.4"
   },
   "allowScripts": {
     "esbuild@0.27.2": true,
