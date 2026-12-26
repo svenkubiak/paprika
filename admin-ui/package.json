@@ -17,13 +17,13 @@
     "@vueuse/core": "^14.4.0",
     "qrcode": "^1.5.4",
     "vue": "^3.5.48",
-    "vue-router": "^5.7.6"
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@types/qrcode": "^1.5.6",
     "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "^6.0.3",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vue-tsc": "^3.4.4"
   },
   "allowScripts": {
